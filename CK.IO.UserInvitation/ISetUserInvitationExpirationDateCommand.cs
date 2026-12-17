@@ -5,11 +5,11 @@ using System;
 namespace CK.IO.UserInvitation;
 
 [Internal]
-public interface ISetUserInvitationExpirationDateCommand : ICommand<ISetUserInvitationExpirationDateCommandResult>, ICommandAuthNormal
+public partial interface ISetUserInvitationExpirationDateCommand : ICommand<ISetUserInvitationExpirationDateCommandResult>, ICommandAuthNormal
 {
     int InvitationId { get; set; }
 
     DateTime NewExpirationDate { get; set; }
 }
 
-public interface ISetUserInvitationExpirationDateCommandResult : IStandardResultPart { }
+public partial interface ISetUserInvitationExpirationDateCommandResult : IStandardResultPart { }

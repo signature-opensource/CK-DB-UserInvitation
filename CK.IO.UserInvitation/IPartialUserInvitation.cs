@@ -2,7 +2,7 @@ using CK.Core;
 
 namespace CK.IO.UserInvitation;
 
-public interface IPartialUserInvitation : IPoco
+public partial interface IPartialUserInvitation : IPoco
 {
     /// <summary>
     /// Gets the token identifier (available only when this is read from the database).
