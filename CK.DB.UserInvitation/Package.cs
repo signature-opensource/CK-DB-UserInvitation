@@ -103,7 +103,7 @@ public abstract class Package : SqlPackage
     public abstract Task<ISetUserInvitationIsActiveCommandResult> SetUserInvitationIsActiveAsync( ISqlCallContext ctx, [ParameterSource] ISetUserInvitationIsActiveCommand cmd );
 
     [CommandHandler]
-    public async Task<IGetUserInvitationBySecretResult?> GetUserInvitationBySecretAsync( ISqlCallContext ctx, UserMessageCollector collector, IGetUserInvitationBySecretQCommand cmd, PocoDirectory pocoDir )
+    public async Task<IGetUserInvitationBySecretResult> GetUserInvitationBySecretAsync( ISqlCallContext ctx, UserMessageCollector collector, IGetUserInvitationBySecretQCommand cmd, PocoDirectory pocoDir )
     {
         var invitation = await GetUserInvitationAsync( ctx, Encoding.UTF8.GetBytes( cmd.Secret ) );
         var partialInv = pocoDir.Create<IPartialUserInvitation>();
