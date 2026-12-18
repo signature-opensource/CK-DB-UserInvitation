@@ -4,7 +4,7 @@ using CK.Core;
 
 namespace CK.IO.UserInvitation;
 
-public interface IUserInvitation : IPoco
+public partial interface IUserInvitation : IPoco
 {
     /// <summary>
     /// Gets the token identifier (available only when this is read from the database).
